@@ -1,5 +1,6 @@
-// Layer 0 — Primitive palette (BASE COLOR.json)
-// Raw swatches; reference these from semantic tokens, not directly in components.
+// Layer 0 — Primitive palette
+// Raw hex swatches. This is the ONLY file that contains hex values.
+// All other layers must reference tokens from this file — never use hex directly.
 
 export const baseColors = {
   popBlack: {
@@ -118,14 +119,234 @@ export const baseColors = {
     100: '#e6f9f1',
   },
   kiqBase: {
-    primary: '#710cbe',
-    primaryShades: '#3a1264',
-    secondary: '#9dff34',
-    secondaryShades: '#96d747',
+    primary:        '#710cbe',
+    primaryShades:  '#3a1264',
+    secondary:      '#9dff34',
+    secondaryShades:'#96d747',
   },
   background: {
-    primary: '#0d0d0d',
+    primary:   '#0d0d0d',
     secondary: '#ffffff',
+  },
+
+  // ── Fyscal foundation primitives ────────────────────────────────────────────
+  // These are the raw hex values that power the foundation / neon collections.
+  fyscal: {
+    white:         '#ffffff',
+    black:         '#171717',
+    grey:          '#efefef',
+    transparent:   '#ffffff00',
+    darkBg:        '#171717',
+
+    // Brand
+    primaryLight:  '#352eff',
+    primaryDark:   '#a1ff5b',
+    secondary:     '#0053ff',
+    tertiary1:     '#7c9dff',
+    tertiary2:     '#030192',
+    variation:     '#ff00ff',
+
+    // Mono
+    mono100Light:  '#e5e5e5',
+    mono100Dark:   '#242424',
+    mono200Light:  '#cccccc',
+    mono200Dark:   '#484848',
+    mono300Light:  '#b2b2b2',
+    mono300Dark:   '#6a6a6a',
+    mono400Light:  '#999999',
+    mono400Dark:   '#666666',
+    mono500:       '#7f7f7f',
+    mono600Light:  '#666666',
+    mono600Dark:   '#999999',
+    mono700Light:  '#4c4c4c',
+    mono700Dark:   '#b2b2b2',
+    mono800Light:  '#333333',
+    mono800Dark:   '#cccccc',
+    mono900Light:  '#191919',
+    mono900Dark:   '#e5e5e5',
+
+    // System
+    danger:        '#ff0000',
+    dangerDark:    '#e93a2a',
+    dangerSoft:    '#ff00001a',
+    success:       '#629c28',
+    successSoft:   '#629c281a',
+    warning:       '#ff8400',
+    warningSoft:   '#ff84001a',
+    natural:       '#d9d9d9',
+    primarySoft:   '#352eff1a',
+
+    // Tint/Primary
+    tintP100Light: '#eaeaff',
+    tintP100Dark:  '#e1e5ef',
+    tintP200Light: '#d6d5ff',
+    tintP200Dark:  '#c3cce0',
+    tintP300Light: '#c2c0ff',
+    tintP300Dark:  '#8a9ac0',
+    tintP400Light: '#aeabff',
+    tintP400Dark:  '#556aa0',
+    tintP500Light: '#9a96ff',
+    tintP500Dark:  '#3c538f',
+    tintP600Light: '#8581ff',
+    tintP600Dark:  '#253b7f',
+    tintP700Light: '#716cff',
+    tintP700Dark:  '#10226e',
+    tintP800Light: '#5d57ff',
+    tintP800Dark:  '#0a1b61',
+    tintP900Light: '#4942ff',
+    tintP900Dark:  '#060070',
+
+    // Shade/Primary
+    shadeP100Light: '#2f29e5',
+    shadeP100Dark:  '#040050',
+    shadeP200Light: '#2a24cc',
+    shadeP200Dark:  '#05005e',
+    shadeP300Light: '#2520b2',
+    shadeP300Dark:  '#040050',
+    shadeP400Light: '#1f1b99',
+    shadeP400Dark:  '#030043',
+    shadeP500Light: '#1a177f',
+    shadeP500Dark:  '#020037',
+    shadeP600Light: '#151266',
+    shadeP600Dark:  '#01002a',
+    shadeP700Light: '#0f0d4c',
+    shadeP700Dark:  '#01001f',
+    shadeP800Light: '#0a0933',
+    shadeP800Dark:  '#000014',
+    shadeP900Light: '#050419',
+    shadeP900Dark:  '#010111',
+
+    // Tint/Secondary
+    tintS100Light: '#e6edff',
+    tintS100Dark:  '#f6fff1',
+    tintS200Light: '#ccddff',
+    tintS200Dark:  '#edffe3',
+    tintS300Light: '#b2cbff',
+    tintS300Dark:  '#e4ffd5',
+    tintS400Light: '#9abaff',
+    tintS400Dark:  '#d2ffb7',
+    tintS500Light: '#6697ff',
+    tintS500Dark:  '#c9ffa7',
+    tintS600Light: '#4c86ff',
+    tintS600Dark:  '#bfff96',
+    tintS700Light: '#3276ff',
+    tintS700Dark:  '#b5ff85',
+    tintS800Light: '#1964ff',
+    tintS800Dark:  '#aeff79',
+    tintS900Light: '#0053ff',
+    tintS900Dark:  '#a3ff68',
+
+    // Shade/Secondary
+    shadeSec100Light: '#004ae6',
+    shadeSec100Dark:  '#8bde4e',
+    shadeSec200Light: '#0042cc',
+    shadeSec200Dark:  '#76be41',
+    shadeSec300Light: '#003ab2',
+    shadeSec300Dark:  '#629e35',
+    shadeSec400Light: '#003199',
+    shadeSec400Dark:  '#4e8029',
+    shadeSec500Light: '#00297f',
+    shadeSec500Dark:  '#3c631e',
+    shadeSec600Light: '#002166',
+    shadeSec600Dark:  '#2a4813',
+    shadeSec700Light: '#00184c',
+    shadeSec700Dark:  '#233c10',
+    shadeSec800Light: '#000f33',
+    shadeSec800Dark:  '#1c300d',
+    shadeSec900Light: '#000819',
+    shadeSec900Dark:  '#010300',
+
+    // Tint/Tertiary
+    tintT100Light: '#f1f5ff',
+    tintT200Light: '#e4ebff',
+    tintT300Light: '#d7e1ff',
+    tintT400Light: '#cbd7ff',
+    tintT500Light: '#b0c5ff',
+    tintT600Light: '#a4bbff',
+    tintT700Light: '#96b0ff',
+    tintT800Light: '#89a6ff',
+    tintT900Light: '#7c9dff',
+
+    // Tint/Tertiary 2
+    tintT2100Light: '#e5e5f4',
+    tintT2200Light: '#cccce9',
+    tintT2300Light: '#b3b2de',
+    tintT2400Light: '#9a99d3',
+    tintT2500Light: '#8180c8',
+    tintT2600Light: '#6766bd',
+    tintT2700Light: '#4e4db2',
+    tintT2800Light: '#3533a7',
+    tintT2900Light: '#1c1a9c',
+
+    // Shade/Tertiary
+    shadeT100Light: '#6f8de5',
+    shadeT200Light: '#637dcc',
+    shadeT300Light: '#566db2',
+    shadeT400Light: '#4a5f99',
+    shadeT500Light: '#3e4e7f',
+    shadeT600Light: '#313e66',
+    shadeT700Light: '#252f4c',
+    shadeT800Light: '#171f34',
+    shadeT900Light: '#0b0f19',
+
+    // Shade/Tertiary 2
+    shadeT2100Light: '#020084',
+    shadeT2200Light: '#020074',
+    shadeT2300Light: '#020066',
+    shadeT2400Light: '#010057',
+    shadeT2500Light: '#010049',
+    shadeT2600Light: '#01003a',
+    shadeT2700Light: '#00002b',
+    shadeT2800Light: '#00001d',
+    shadeT2900Light: '#00000e',
+
+    // Neon-specific
+    neonBlack:      '#101010',
+    neonPrimary:    '#05005d',
+    neonSecondary:  '#a1ff5b',
+    neonTertiary1:  '#4af482',
+    neonTertiary2:  '#00ffff',
+    neonVariation:  '#ff0090',
+    neonVariation2: '#2d34ef',
+    neonShade100:   '#6bf800',
+    neonShade200:   '#62e400',
+
+    // Neon Tint/Primary
+    neonTintP100: '#fafaff',
+    neonTintP200: '#e8e6ff',
+    neonTintP300: '#d5d3ff',
+    neonTintP400: '#c4bfff',
+    neonTintP500: '#b0abff',
+    neonTintP600: '#9d98ff',
+    neonTintP700: '#8b84ff',
+    neonTintP800: '#7871ff',
+    neonTintP900: '#665eff',
+
+    // Neon Shade/Primary
+    neonShadeP100: '#05005d',
+    neonShadeP200: '#060071',
+    neonShadeP300: '#070085',
+    neonShadeP400: '#090098',
+    neonShadeP500: '#0900ab',
+    neonShadeP600: '#0a00bf',
+    neonShadeP700: '#0b00d4',
+    neonShadeP800: '#0c00e6',
+    neonShadeP900: '#0d00fa',
+
+    // Neon Tint/Secondary
+    neonTintSec100: '#fbfff9',
+    neonTintSec200: '#f0ffe4',
+    neonTintSec300: '#e4ffd1',
+    neonTintSec400: '#daffbe',
+    neonTintSec500: '#ceffa9',
+    neonTintSec600: '#c4ff96',
+    neonTintSec700: '#b8ff82',
+    neonTintSec800: '#adff6f',
+    neonTintSec900: '#96ff47',
+
+    // Misc tokens referenced in colorTokens
+    bubbleOutcomingBg: '#352eff19',
+    toggleDisabled2:   '#e4ebff',
   },
 };
 
